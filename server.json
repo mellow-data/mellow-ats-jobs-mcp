@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/mellow-ats-jobs-mcp",
+  "title": "Mellow Multi-ATS Tech Jobs MCP",
+  "description": "Daily open engineering and AI job postings from Greenhouse, Lever, Ashby, and SmartRecruiters with USD salaries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mellowdata.net/ats-jobs",
+  "repository": {
+    "url": "https://github.com/mellow-data/mellow-ats-jobs-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mellowdata.net/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jobs.mellowdata.net/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Mellow Data API key for querying live ATS job postings and company boards.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
